@@ -1,0 +1,10 @@
+{
+  "name": "unslop-ui",
+  "description": "Find and remove generic AI-looking UI (purple gradients, icon card rows, emoji icons, invented stats, buzzwords) and replace it with design choices that fit the product.",
+  "version": "1.0.0",
+  "author": { "name": "cosmo-uz", "url": "https://github.com/cosmo-uz" },
+  "homepage": "https://github.com/cosmo-uz/unslop-ui-skill",
+  "repository": "https://github.com/cosmo-uz/unslop-ui-skill",
+  "license": "MIT",
+  "keywords": ["ui", "design", "ai-slop", "design-review", "frontend", "css", "tailwind"]
+}

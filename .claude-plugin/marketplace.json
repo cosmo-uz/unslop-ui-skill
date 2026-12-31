@@ -1,0 +1,15 @@
+{
+  "name": "unslop-ui-skill",
+  "description": "A Claude skill that removes AI slop from user interfaces.",
+  "owner": {
+    "name": "cosmo-uz",
+    "url": "https://github.com/cosmo-uz"
+  },
+  "plugins": [
+    {
+      "name": "unslop-ui",
+      "source": "./",
+      "description": "Find and remove generic AI-looking UI (purple gradients, icon card rows, emoji icons, invented stats, buzzwords) and replace it with design choices that fit the product."
+    }
+  ]
+}

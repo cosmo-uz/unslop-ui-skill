@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PressBox: laundry from a locker in your lobby</title>
+<style>
+  /* Subject: the steel locker bank in the lobby. DIN is the lettering on its doors.
+     Yellow marks one thing only: your locker, and the way to get it. */
+  :root { --wall: #eaf0ee; --steel: #2c6660; --seam: #1d4a45; --ink: #12302c; --yours: #ffcf33;
+          --door: "DIN Alternate", Bahnschrift, "Arial Narrow", sans-serif; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 18px/1.5 system-ui, sans-serif; color: var(--ink); background: var(--wall); }
+  a { color: inherit; text-underline-offset: 4px; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  nav, main { max-width: 1160px; margin: 0 auto; padding-inline: 32px; }
+  nav { display: flex; gap: 28px; align-items: baseline; padding-block: 24px; }
+  .logo { font: 700 24px var(--door); margin-right: auto; }
+  .top { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; padding-block: 40px 72px; }
+  h1 { font: 700 clamp(44px, 5.6vw, 72px)/1 var(--door); letter-spacing: -.015em; }
+  .top p { max-width: 34ch; margin: 24px 0 32px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; }
+  .book { background: var(--yours); padding: 14px 24px; border-radius: 4px; font-weight: 700; text-decoration: none; }
+  .book:hover { background: #ffdd66; }
+  .bank { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 104px; gap: 3px; padding: 3px; background: var(--seam); }
+  .bank span { background: var(--steel); color: #cfe3df; font: 700 20px var(--door); padding: 10px 12px; }
+  .bank .yours { grid-column: span 2; grid-row: span 2; background: var(--yours); color: var(--ink); font-size: 64px; line-height: 1; display: flex; flex-direction: column; justify-content: space-between; }
+  .yours small { font: 600 17px/1.35 system-ui, sans-serif; }
+  .facts { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; padding-block: 48px 88px; border-top: 3px solid var(--seam); }
+  h2 { font: 700 32px/1.1 var(--door); margin-bottom: 20px; }
+  dl { display: grid; grid-template-columns: max-content 1fr; gap: 14px 28px; }
+  dt { font: 700 20px/1.35 var(--door); }
+  dd { margin: 0; max-width: 36ch; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  td { padding: 10px 0; border-bottom: 1px solid #b9cbc7; }
+  td:last-child { text-align: right; font-weight: 700; }
+  @media (max-width: 800px) {
+    nav, main { padding-inline: 20px; }
+    .top, .facts { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    .top { padding-block: 20px 48px; }
+    .bank { grid-auto-rows: 76px; }
+    nav { gap: 20px; }
+  }
+</style>
+</head>
+<body>
+<nav><span class="logo">PressBox</span><a href="/how">How it works</a><a href="#price">Price</a></nav>
+<main>
+  <section class="top">
+    <div>
+      <h1>In the locker by&nbsp;9. Clean by&nbsp;9 tomorrow.</h1>
+      <p>Leave your laundry in a locker in your building’s lobby. We wash it and bring it back to the same place.</p>
+      <div class="actions">
+        <a class="book" id="book" href="/book" data-track="hero-book">Book a locker</a>
+        <a href="/how">See how it works</a>
+      </div>
+    </div>
+    <div class="bank" role="img" aria-label="A bank of lockers. Number 14 is yours.">
+      <span>10</span><span>11</span><span>12</span><span>13</span>
+      <span class="yours">14<small>Your bag,<br>back by 9 am</small></span><span>15</span><span>16</span>
+      <span>17</span><span>18</span>
+      <span>19</span><span>20</span><span>21</span><span>22</span>
+    </div>
+  </section>
+  <section class="facts">
+    <div>
+      <h2>What happens to your bag</h2>
+      <dl>
+        <dt>Before 9 am</dt><dd>Drop it in a locker. The lobby lockers work day and night.</dd>
+        <dt>That day</dt><dd>We wash it on its own, never mixed with anyone else’s.</dd>
+        <dt>9 am next day</dt><dd>It’s back in the locker.</dd>
+      </dl>
+    </div>
+    <div id="price">
+      <h2>$2.10 a pound</h2>
+      <table>
+        <tr><td>5 lb</td><td>$10.50</td></tr>
+        <tr><td>10 lb</td><td>$21.00</td></tr>
+        <tr><td>20 lb</td><td>$42.00</td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+</body>
+</html>
